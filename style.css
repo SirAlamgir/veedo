@@ -1,0 +1,19 @@
+html{scroll-behavior:smooth}
+.reveal,.reveal-l,.reveal-r{opacity:0;transition:opacity .8s ease,transform .8s ease}
+.reveal{transform:translateY(30px)}.reveal-l{transform:translateX(-40px)}.reveal-r{transform:translateX(40px)}
+.show{opacity:1!important;transform:none!important}
+.float{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{translate:0 -14px}}
+.blob{animation:blob 10s ease-in-out infinite alternate}
+@keyframes blob{to{transform:translate(40px,30px) scale(1.15)}}
+.marquee{animation:marq 30s linear infinite;width:max-content}
+@keyframes marq{to{transform:translateX(-50%)}}
+.btn{transition:transform .25s,box-shadow .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 25px rgba(0,0,0,.2)}
+.card{transition:transform .35s,box-shadow .35s}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(0,0,0,.12)}
+.pulse{animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+#nav.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(10px);box-shadow:0 1px 12px rgba(0,0,0,.08)}
+.faq.open .plus{transform:rotate(45deg)}.plus{transition:transform .3s;display:inline-block;font-size:1.2rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.reveal-l,.reveal-r{opacity:1;transform:none}}
